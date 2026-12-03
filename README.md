@@ -35,3 +35,34 @@ The easiest way to deploy your Next.js app is to use the [Vercel Platform](https
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
 # Bongo-Academy-Scout-Development-Platform
+<!-- BONGO-ACADEMY-OVERVIEW-BEGIN -->
+## Bongo Academy Scout & Development Platform
+
+Football academy management, player development and evidence-based scouting. The current prototype is a synthetic Next.js roster. Go REST backend and PostgreSQL are planned, not implemented. Real-player data is prohibited until applicable release gates are accepted.
+
+### Repository layout and local frontend
+
+- `frontend/` — Next.js, TypeScript and Tailwind.
+- `backend/` — planned Go modular monolith (empty locally as reported).
+- `docs/` — engineering specifications and project status.
+
+From the repository root, using the already installed dependencies:
+
+```bash
+cd frontend
+npm run dev
+```
+
+Open http://localhost:3000 (intended default). Reported lint and TypeScript checks: `npm run lint` and `./node_modules/.bin/tsc --noEmit --incremental false`, from frontend. Production build and clean install are not yet verified. No backend or database startup commands are available yet.
+
+### Engineering documentation
+
+- [Architecture and specifications](docs/ARCHITECTURE.md)
+- [Accepted decisions](docs/DECISIONS.md)
+- [Roadmap](docs/ROADMAP.md)
+- [Project status, handoff and known issues](docs/PROJECT_STATUS.md)
+- [Learning tracker](docs/LEARNING.md)
+- [Agent instructions](AGENTS.md)
+
+This overview reflects the current monorepo. Any older root-level Next.js setup instructions above should be interpreted from `frontend/`; do not run commands from the wrong directory.
+<!-- BONGO-ACADEMY-OVERVIEW-END -->
